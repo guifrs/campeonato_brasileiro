@@ -22,7 +22,7 @@ Modelo propositalmente simplificado para focar em probabilidade e simulação Mo
 ### Setup
 
 ```bash
-git clone <repositorio>
+git clone https://github.com/guifrs/campeonato_brasileiro.git
 cd campeonato_brasileiro
 uv sync
 ```
